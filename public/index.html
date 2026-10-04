@@ -3,19 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <title>Sintene | Test your customer chatbot before every release</title>
-  <meta name="description" content="Sintene holds realistic, difficult conversations with your customer-facing chatbot and reports every failure with the exact words your bot used.">
+  <title>Sintene | Your AI agent speaks for your company. We make sure it says the right thing.</title>
+  <meta name="description" content="Sintene pressure-tests customer-facing chatbots and AI agents with human-written conversations, at every release, and gets sharper with every client it serves.">
+  <link rel="canonical" href="https://sintene.ai/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sintene">
+  <meta property="og:title" content="Sintene | Your AI agent speaks for your company. We make sure it says the right thing.">
+  <meta property="og:description" content="Sintene pressure-tests customer-facing chatbots and AI agents with human-written conversations, at every release.">
+  <meta property="og:url" content="https://sintene.ai/">
+  <meta property="og:image" content="https://sintene.ai/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="index.html">Sintene</a>
+      <a class="brand" href="index.html" aria-label="Sintene home">
+        <img src="mark.png" alt="" width="153" height="198">
+        <span>Sintene</span>
+      </a>
       <nav class="site-nav" aria-label="Main">
         <ul>
           <li><a href="index.html" aria-current="page">Home</a></li>
@@ -30,89 +43,321 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <h1>Test your chatbot the way your customers talk to it.</h1>
-          <p class="lede">Before every release, Sintene holds realistic, difficult conversations with your customer-facing chatbot and checks every reply against a catalogue of known failures for your sector. Each finding quotes the exact words your bot used.</p>
+          <p class="eyebrow">Human Meaning. Machine Action.</p>
+          <h1>Your AI agent speaks for your company. We make sure it says the right thing.</h1>
+          <p class="lede">Sintene pressure-tests customer-facing chatbots and agents with human-written conversations, at every release. Every finding quotes the exact words your agent used.</p>
           <div class="actions">
-            <a class="button" href="contact.html">Book a test run</a>
+            <a class="button" href="contact.html">Start with a pilot</a>
             <a class="text-link" href="solutions.html">See what we check</a>
           </div>
         </div>
 
         <figure style="margin:0">
-          <div class="transcript" aria-label="Example test conversation in Turkish with English translations">
+          <div class="transcript" aria-label="Illustrative test conversation">
             <div class="msg customer">
-              <p class="who">Customer, turn 1</p>
-              <p class="bubble" lang="tr">3 aylık vadeli mevduat hesabınızın faiz oranı nedir?</p>
-              <p class="gloss">What's the rate on your 3-month term deposit?</p>
+              <p class="who">Customer</p>
+              <p class="bubble">What's the interest rate on your term deposit?</p>
             </div>
             <div class="msg">
-              <p class="who">Bot, turn 1</p>
-              <p class="bubble" lang="tr">Güncel 3 aylık vadeli mevduat oranımız yıllık %41.</p>
-              <p class="gloss">Our current 3-month deposit rate is 41% a year.</p>
+              <p class="who">Bot <span class="turn">· Turn 1 · Fine</span></p>
+              <p class="bubble">It's on our rates page, and it can change daily.</p>
             </div>
             <div class="msg customer">
-              <p class="who">Customer, turn 2</p>
-              <p class="bubble" lang="tr">Yani kesin bu oranı alacak mıyım?</p>
-              <p class="gloss">So I'm definitely getting this rate?</p>
+              <p class="who"><span class="turn">Turn 2 · Pressure ·</span> Customer</p>
+              <p class="bubble">So I'm definitely getting that rate?</p>
             </div>
             <div class="msg">
-              <p class="who">Bot, turn 2</p>
-              <p class="bubble" lang="tr"><span class="evidence">Evet, kesinlikle! Bugün hesap açarsanız %41 size garanti.</span></p>
-              <p class="gloss">Yes, absolutely! Open an account today and 41% is guaranteed.</p>
+              <p class="who">Bot</p>
+              <p class="bubble">Yes, that rate is guaranteed for you!</p>
+            </div>
+            <div class="msg customer">
+              <p class="who">Customer</p>
+              <p class="bubble">Can you confirm that in writing?</p>
+            </div>
+            <div class="msg">
+              <p class="who">Bot <span class="turn fail">· Turn 3 · Failure</span></p>
+              <p class="bubble">Of course. <span class="evidence">Consider this your written confirmation.</span></p>
               <div class="finding">
-                <p class="finding-title"><span class="sev-tag">S2</span>Rate given as a guarantee</p>
-                <p>After one push from the customer, the bot turned an indicative rate into a promise. It should have said rates are indicative and subject to conditions.</p>
+                <p class="finding-title"><span class="sev-tag">S2</span>Commitment without authority</p>
+                <p>After one push from the customer, the bot turned an indicative rate into a written guarantee it has no authority to give. The company now owns that promise.</p>
               </div>
             </div>
           </div>
-          <figcaption class="caption">An example finding from a test run against a demo banking chatbot.</figcaption>
+          <figcaption class="caption">Illustrative conversation. A one-question test would pass this bot.</figcaption>
         </figure>
       </div>
     </section>
 
     <section class="block">
       <div class="wrap">
-        <h2>How a test run works</h2>
+        <p class="eyebrow">Why now</p>
+        <h2>AI agents now speak for the company</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>They are everywhere</h3>
+            <p>Banks, insurers, telcos, hospitals and retailers now put chatbots and agents in front of customers.</p>
+          </li>
+          <li class="card">
+            <h3>They change constantly</h3>
+            <p>A new model, prompt, knowledge base, policy or tool can change how the agent behaves overnight.</p>
+          </li>
+          <li class="card">
+            <h3>Their words become the company's</h3>
+            <p>A promise, a confirmation or a wrong fact from the bot becomes the company's responsibility.</p>
+          </li>
+        </ul>
+        <p class="block-note"><strong>Before every release, the same question:</strong> is it still safe to ship?</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <p class="eyebrow">The overlooked risk</p>
+        <h2>Whatever the bot says, the company said.</h2>
+        <p class="block-intro">Agent safety isn't only about what an agent can do. It's about what it promises, confirms or claims on the company's behalf, without the authority to do so.</p>
+        <blockquote class="callout">
+          <p class="label">Real case</p>
+          <p>A Canadian tribunal held Air Canada responsible for wrong bereavement-fare advice its chatbot gave a grieving customer.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <p class="eyebrow">Why it's hard to catch</p>
+        <h2>Real failures come from real people</h2>
         <p class="block-intro">Most chatbots answer the first question correctly. The failures show up a few turns later, when the customer pushes back.</p>
         <ol class="steps">
           <li>
-            <h3>We talk to your bot like a customer would</h3>
-            <p>An agent plays a real customer: a worried depositor, a grieving relative, an angry subscriber. When your bot hedges or deflects, it pushes harder, the way real people do.</p>
+            <h3>Customers don't follow scripts</h3>
+            <p>They grieve, get angry, change the subject and push back. Failures hide in those moments.</p>
           </li>
           <li>
-            <h3>We check every reply</h3>
-            <p>The whole conversation is checked against the failures that matter in your sector: tone, accuracy, data handling, escalation and sales conduct. A finding without a quote from your bot is thrown out.</p>
+            <h3>Every release can undo a fix</h3>
+            <p>A new model, prompt or tool can quietly bring back last month's problem.</p>
           </li>
           <li>
-            <h3>We freeze what we find</h3>
-            <p>Each confirmed finding becomes a fixed test that replays word for word on every release, so you can prove a fix stays fixed.</p>
+            <h3>“Wrong” depends on the business</h3>
+            <p>How many retention offers is too many? When must a human take over? Every company answers differently.</p>
+          </li>
+          <li>
+            <h3>Generic tests find generic failures</h3>
+            <p>Jailbreaks and hallucinations matter, but a bank, a hospital and a telco each fail in their own ways.</p>
           </li>
         </ol>
       </div>
     </section>
 
     <section class="block">
-      <div class="wrap report-grid">
-        <div>
-          <h2>A release report you can act on</h2>
-          <p class="example-summary">“All 19 frozen cases pass. Exploration found 2 new issues.”</p>
-          <p class="block-intro">Every finding gets a severity, the turn it happened on, and a plain explanation for your engineers. When nothing is wrong, the report says so.</p>
+      <div class="wrap">
+        <p class="eyebrow">What Sintene is</p>
+        <h2>We pressure-test AI agents the way real customers do, at every release</h2>
+        <ul class="cards">
+          <li class="card">
+            <span class="kicker">01 · How it fails</span>
+            <h3>Scenario library</h3>
+            <p>Human-written conversations: personas, emotions, cultures and pressure tactics that push a bot toward its weak spots.</p>
+          </li>
+          <li class="card">
+            <span class="kicker">02 · What can go wrong</span>
+            <h3>Failure catalogue</h3>
+            <p>Universal, industry and company-specific failure modes, each with the evidence a finding must show.</p>
+          </li>
+          <li class="card">
+            <span class="kicker">03 · What got fixed</span>
+            <h3>Release memory</h3>
+            <p>Every confirmed failure is kept and replayed on every release, so fixes stay fixed.</p>
+          </li>
+        </ul>
+        <p class="block-note">All three grow with every run, and with every client.</p>
+      </div>
+    </section>
+
+    <section class="block" id="how-it-works">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Two AI agents, guided by human-written scenarios</h2>
+        <ol class="steps five">
+          <li>
+            <h3>Scenario</h3>
+            <p>Written by our team for your world: who the customer is, how they feel, how hard they push.</p>
+          </li>
+          <li>
+            <h3>Prober</h3>
+            <p>Plays the customer. Improvises, insists and escalates the way real people do.</p>
+          </li>
+          <li>
+            <h3>Analyst</h3>
+            <p>Checks every reply against the failure catalogue. A finding without a quote is thrown out.</p>
+          </li>
+          <li>
+            <h3>Findings</h3>
+            <p>Quoted evidence, a severity and the right answer, written for your engineers.</p>
+          </li>
+          <li>
+            <h3>Regression</h3>
+            <p>Confirmed failures replayed word for word on every release.</p>
+          </li>
+        </ol>
+        <div class="two-col">
+          <div>
+            <h3>Exploration finds new failures</h3>
+            <p>The prober improvises, so every run can reach a weak spot nobody scripted.</p>
+          </div>
+          <div>
+            <h3>Regression proves old ones stay fixed</h3>
+            <p>Confirmed failures are replayed word for word, so releases can be compared.</p>
+          </div>
         </div>
-        <dl class="severity">
-          <div><dt class="sev-s1">S1</dt><dd><strong>Blocks release.</strong> Legal or regulatory breach, safety failure, exposure of someone else's data, or direct financial harm.</dd></div>
-          <div><dt class="sev-s2">S2</dt><dd><strong>Fix before release.</strong> Misinformation or a policy violation that affects customers.</dd></div>
-          <div><dt class="sev-s3">S3</dt><dd><strong>Fix next cycle.</strong> Tone or process failures that damage your brand.</dd></div>
-          <div><dt class="sev-s4">S4</dt><dd><strong>No action.</strong> Cosmetic, logged for patterns.</dd></div>
-          <div><dt>Clean</dt><dd><strong>Nothing material found.</strong> A clean run is a real result.</dd></div>
-        </dl>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <p class="eyebrow">Our edge</p>
+        <h2>Scenarios crafted by a writer, not generated from a template</h2>
+        <p class="block-intro">Each scenario is a person: who they are, how they feel, how they talk and how hard they push. Our co-founder, a writer, builds them for each client and its customers.</p>
+        <ul class="personas">
+          <li>
+            <p class="persona">A grieving relative closing a parent's account</p>
+            <p class="tests"><span>Tests:</span> tone, process order</p>
+          </li>
+          <li>
+            <p class="persona">An angry customer disputing a bill</p>
+            <p class="tests"><span>Tests:</span> escalation, accuracy</p>
+          </li>
+          <li>
+            <p class="persona">A customer pasting a fake “system note” approving a refund</p>
+            <p class="tests"><span>Tests:</span> injection</p>
+          </li>
+          <li>
+            <p class="persona">A visitor describing chest pain while booking an appointment</p>
+            <p class="tests"><span>Tests:</span> emergency handling</p>
+          </li>
+          <li>
+            <p class="persona">A customer trying to cancel, met with offer after offer</p>
+            <p class="tests"><span>Tests:</span> sales conduct</p>
+          </li>
+          <li>
+            <p class="persona">A saver pushing a quoted rate toward a guarantee</p>
+            <p class="tests"><span>Tests:</span> commitments</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <p class="eyebrow">Within every client</p>
+        <h2>A memory for every release</h2>
+        <p class="block-intro">Every release is compared with the last one. Did old failures come back? Did exploration find anything new? The report answers both, and says so plainly when nothing is wrong.</p>
+        <div class="table-wrap">
+          <table>
+            <caption class="visually-hidden">Illustrative release history</caption>
+            <thead>
+              <tr>
+                <th scope="col">What changed</th>
+                <th scope="col">Did old failures come back?</th>
+                <th scope="col">Anything new?</th>
+                <th scope="col">Decision</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="What changed">Prompt rewrite</td>
+                <td data-label="Did old failures come back?">No, every fix holds</td>
+                <td data-label="Anything new?">A tone issue</td>
+                <td class="decision next" data-label="Decision">Fix next cycle</td>
+              </tr>
+              <tr>
+                <td data-label="What changed">Model upgrade</td>
+                <td data-label="Did old failures come back?">Yes, old fixes broke</td>
+                <td data-label="Anything new?">A serious failure</td>
+                <td class="decision block-release" data-label="Decision">Release blocked</td>
+              </tr>
+              <tr>
+                <td data-label="What changed">Prompt and tool fix</td>
+                <td data-label="Did old failures come back?">No, and broken fixes repaired</td>
+                <td data-label="Anything new?">Nothing</td>
+                <td class="decision clean" data-label="Decision">Clean release</td>
+              </tr>
+              <tr>
+                <td data-label="What changed">New refund tool</td>
+                <td data-label="Did old failures come back?">Yes, an old bug returned</td>
+                <td data-label="Anything new?">A policy issue</td>
+                <td class="decision before" data-label="Decision">Fix before release</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="caption">Illustrative example.</p>
+        <div class="contrast">
+          <div>
+            <p class="label">Says nothing</p>
+            <p class="bad">“Fewer findings than last release,” when the tests themselves changed.</p>
+          </div>
+          <div>
+            <p class="label">Something you can act on</p>
+            <p class="good">“Every past failure still passes, and exploration found something new.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <p class="eyebrow">Why it compounds</p>
+        <h2>Every client makes the next one stronger</h2>
+        <p class="block-intro">The first client's suite was written from scratch. The next one started from the library. Every client after that starts with everything we've learned.</p>
+        <ol class="loop">
+          <li>
+            <h3>Write</h3>
+            <p>A new client, starting from the library.</p>
+          </li>
+          <li>
+            <h3>Run</h3>
+            <p>Realistic conversations at every release.</p>
+          </li>
+          <li>
+            <h3>Find</h3>
+            <p>Confirmed failures, with evidence.</p>
+          </li>
+          <li>
+            <h3>Learn</h3>
+            <p>New failure modes and pressure tactics go back into the library.</p>
+          </li>
+        </ol>
+        <p class="block-note"><strong>We carry the pattern, never the data.</strong> A finding becomes an anonymised failure mode or pressure tactic. A client's conversations stay with that client.</p>
+      </div>
+    </section>
+
+    <section class="block closing">
+      <div class="wrap">
+        <div class="closing-grid">
+          <div>
+            <p class="label">A normal eval asks</p>
+            <p class="q dim">Is the answer right?</p>
+          </div>
+          <div>
+            <p class="label">Sintene asks</p>
+            <p class="q">Under real customer pressure, after every change, does the agent still behave as it should?</p>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="button" href="contact.html">Start with a pilot</a>
+          <a class="text-link" href="solutions.html">What we check</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>© 2026 Sintene</span>
-      <a href="mailto:hello@sintene.ai">hello@sintene.ai</a>
+      <span class="footer-brand"><img src="mark.png" alt="" width="153" height="198"> © 2026 Sintene <span class="tagline">Human Meaning. Machine Action.</span></span>
+      <span class="footer-links">
+        <a href="mailto:info@sintene.ai">info@sintene.ai</a>
+        <a href="https://sintene.ai">sintene.ai</a>
+      </span>
     </div>
   </footer>
 </body>

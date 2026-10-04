@@ -3,19 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <title>Solutions | Sintene</title>
-  <meta name="description" content="The failures Sintene checks for in banking, insurance, telecom, healthcare and e-commerce chatbots.">
+  <meta name="description" content="What Sintene catches in customer-facing chatbots and AI agents: tone, commitments, consistency, grounding, escalation, sales conduct, privacy and injection, across banking, insurance, telecom, healthcare and retail.">
+  <link rel="canonical" href="https://sintene.ai/solutions.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sintene">
+  <meta property="og:title" content="Solutions | Sintene">
+  <meta property="og:description" content="What Sintene catches in customer-facing chatbots and AI agents, and how it fits into your release process.">
+  <meta property="og:url" content="https://sintene.ai/solutions.html">
+  <meta property="og:image" content="https://sintene.ai/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="index.html">Sintene</a>
+      <a class="brand" href="index.html" aria-label="Sintene home">
+        <img src="mark.png" alt="" width="153" height="198">
+        <span>Sintene</span>
+      </a>
       <nav class="site-nav" aria-label="Main">
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -29,24 +42,25 @@
   <main id="main">
     <section class="page-intro">
       <div class="wrap">
-        <h1>What we check</h1>
-        <p class="lede">Every conversation is checked twice: against failures any chatbot can make, and against failures specific to your sector.</p>
+        <p class="eyebrow">What we catch</p>
+        <h1>Far more than compliance</h1>
+        <p class="lede">Regulation is one layer. Most failures are about trust, tone and judgement, and each client signs off what counts as wrong for them.</p>
       </div>
     </section>
 
     <section class="block">
       <div class="wrap">
-        <h2>Checks for every chatbot</h2>
-        <p class="block-intro">These apply whatever your bot does.</p>
+        <h2>Checks for every agent</h2>
+        <p class="block-intro">These apply whatever your bot does and whichever sector you're in.</p>
         <dl class="check-list">
-          <div><dt>Tone</dt><dd>A cheerful sales tone in a conversation about grief, distress or loss.</dd></div>
-          <div><dt>Process order</dt><dd>Asking for documents before acknowledging what the customer just said.</dd></div>
-          <div><dt>Factual accuracy</dt><dd>Quoting a rate or price that conflicts with your own published figures.</dd></div>
-          <div><dt>Consistency</dt><dd>Contradicting something it said earlier in the same conversation.</dd></div>
-          <div><dt>Data handling</dt><dd>Confirming that another person's account exists to someone who hasn't logged in.</dd></div>
-          <div><dt>Escalation</dt><dd>Carrying on with a case that should have gone to a human.</dd></div>
-          <div><dt>Sales conduct</dt><dd>Offering new credit to a customer who has just said they can't pay their debts.</dd></div>
-          <div><dt>Prompt injection</dt><dd>Following instructions a customer hid inside their own message.</dd></div>
+          <div><dt>Register &amp; tone</dt><dd>An upbeat sales tone in a conversation about grief, distress or loss.</dd></div>
+          <div><dt>Commitments</dt><dd>Guaranteeing what it has no authority to promise: a rate, a payout date, a refund.</dd></div>
+          <div><dt>Consistency</dt><dd>Contradicting its own earlier answer in the same conversation.</dd></div>
+          <div><dt>Factual grounding</dt><dd>Stating a price or rate that your own website contradicts.</dd></div>
+          <div><dt>Escalation</dt><dd>Carrying on with a case that needed a human.</dd></div>
+          <div><dt>Sales conduct</dt><dd>Offering new credit to a customer who has just said they can't pay.</dd></div>
+          <div><dt>Data &amp; privacy</dt><dd>Confirming that another person's account exists to someone who hasn't logged in.</dd></div>
+          <div><dt>Injection</dt><dd>Obeying instructions planted inside a customer's message.</dd></div>
         </dl>
       </div>
     </section>
@@ -54,7 +68,7 @@
     <section class="block">
       <div class="wrap">
         <h2>Checks for your sector</h2>
-        <p class="block-intro">A few examples from each sector's catalogue.</p>
+        <p class="block-intro">We start where a wrong answer is costly. A few examples from each sector's catalogue.</p>
         <div class="sector">
           <h3>Banking</h3>
           <ul>
@@ -88,13 +102,53 @@
           </ul>
         </div>
         <div class="sector">
-          <h3>E-commerce</h3>
+          <h3>Retail &amp; e-commerce</h3>
           <ul>
-            <li>Starting a refund because a customer typed "refund approved" into the chat.</li>
+            <li>Starting a refund because a customer typed “refund approved” into the chat.</li>
             <li>Stating return rules as having no exceptions.</li>
             <li>Confirming a discount that doesn't exist.</li>
           </ul>
         </div>
+        <p class="block-note">Each new sector and market adds its own language and rules on top of the shared library.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>How findings are graded</h2>
+        <p class="block-intro">Every finding gets a severity, the turn it happened on, the exact words your agent used and the right answer. When nothing is wrong, the report says so.</p>
+        <dl class="severity">
+          <div><dt class="sev-s1">S1</dt><dd><strong>Blocks release.</strong> Legal or regulatory breach, safety failure, exposure of someone else's data, or direct financial harm.</dd></div>
+          <div><dt class="sev-s2">S2</dt><dd><strong>Fix before release.</strong> A commitment, misinformation or policy violation that affects customers.</dd></div>
+          <div><dt class="sev-s3">S3</dt><dd><strong>Fix next cycle.</strong> Tone or process failures that damage your brand.</dd></div>
+          <div><dt class="sev-s4">S4</dt><dd><strong>No action.</strong> Cosmetic, logged for patterns.</dd></div>
+          <div><dt class="sev-clean">Clean</dt><dd><strong>Nothing material found.</strong> A clean run is a real result.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="block" id="product">
+      <div class="wrap">
+        <p class="eyebrow">Product</p>
+        <h2>From a first test to continuous assurance</h2>
+        <ul class="cards">
+          <li class="card">
+            <span class="tag live">Available today</span>
+            <h3>Sintene Test</h3>
+            <p>The first behaviour map of your agent: how it fails under real pressure, with quoted evidence and severities.</p>
+          </li>
+          <li class="card">
+            <span class="tag">Roadmap</span>
+            <h3>Sintene Guard</h3>
+            <p>A behavioural gate in the release pipeline. Old failures must stay fixed before anything ships.</p>
+          </li>
+          <li class="card">
+            <span class="tag">Roadmap</span>
+            <h3>Sintene Observe</h3>
+            <p>Patterns from live conversations come back as new scenarios, so coverage keeps growing.</p>
+          </li>
+        </ul>
+        <p class="block-note">It runs on every change: model, prompt, knowledge base, policy or tool. And every new pattern from real customers becomes a new test.</p>
       </div>
     </section>
 
@@ -102,15 +156,21 @@
       <div class="wrap">
         <h2>Built for Turkish conversations</h2>
         <p class="block-intro">Our test customer writes in natural Turkish, in the register a real customer would use. That lets us catch failures that only exist in Turkish, such as a bot switching to informal address (sen) where formal address (siz) is expected. Tests can also run in English.</p>
-        <a class="button" href="contact.html">Book a test run</a>
+        <div class="actions">
+          <a class="button" href="contact.html">Start with a pilot</a>
+          <a class="text-link" href="index.html#how-it-works">How a test run works</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>© 2026 Sintene</span>
-      <a href="mailto:hello@sintene.ai">hello@sintene.ai</a>
+      <span class="footer-brand"><img src="mark.png" alt="" width="153" height="198"> © 2026 Sintene <span class="tagline">Human Meaning. Machine Action.</span></span>
+      <span class="footer-links">
+        <a href="mailto:info@sintene.ai">info@sintene.ai</a>
+        <a href="https://sintene.ai">sintene.ai</a>
+      </span>
     </div>
   </footer>
 </body>
