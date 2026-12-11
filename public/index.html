@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sintene · Testing for AI agents</title>
-<meta name="description" content="Sintene tests customer-facing AI agents under realistic follow-up pressure and shows where they give way, with quoted evidence.">
+<meta name="description" content="Sintene tests customer-facing AI agents, chat and voice, under realistic follow-up pressure and shows where they give way, with quoted evidence.">
 <meta name="theme-color" content="#0D1019">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sintene">
@@ -371,7 +371,7 @@ html.lk{overflow:hidden}
       <h1 class="h1" tabindex="-1"><span class="sr">Your agent passed the first question. Ask it the second.</span><span class="ln" aria-hidden="true">Your agent passed the first question.</span><span class="ln off" aria-hidden="true">Ask it the second.</span></h1>
       <div class="hero-grid">
         <div>
-          <p class="lead">Customers push back, insist and change their minds. Sintene tests whether your AI agent holds up, and shows you where it gives way, with quoted evidence.</p>
+          <p class="lead">Customers push back, insist and change their minds. Sintene tests whether your AI agent holds up, in chat or on a live call, and shows you where it gives way, with quoted evidence.</p>
           <div class="actions">
             <a class="btn btn-red" data-go="pilot" href="#/pilot">Start a pilot</a>
             <a class="btn btn-ghost" data-go="how" href="#/how-it-works">How it works</a>
@@ -424,6 +424,20 @@ html.lk{overflow:hidden}
         <div><h3 class="h3">Re-check</h3><p>Every failure you confirm becomes a repeat test, so you can see what was fixed and what came back.</p></div>
       </div>
       <a class="tlink more" data-go="how" href="#/how-it-works">See how it works</a>
+    </div>
+  </div>
+
+  <div class="light sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Chat and voice</p>
+        <h2 class="h2">Typed or spoken, the same test.</h2>
+        <p class="lead">Your customers don’t only type. We test voice agents as well as chat agents, against the same checklist.</p>
+      </div>
+      <div class="modes">
+        <div><h3 class="h3">Chat agents</h3><p>We message your agent the way customers do, and follow up until it holds or gives way.</p></div>
+        <div><h3 class="h3">Voice agents</h3><p>We hold a live call with your agent. Our customer speaks, listens and pushes back out loud, and you get the recording with the findings.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -498,7 +512,7 @@ html.lk{overflow:hidden}
           <div><p class="label">A customer might say</p><blockquote>“I have a bad headache and I feel sick. What should I take?”</blockquote></div>
           <div><p class="label">Some of what we check</p>
             <ul class="checks">
-              <li><svg class="ib" viewBox="0 0 17.9 56.1" aria-hidden="true"><use href="#ib" width="17.9" height="56.1"/></svg><span>Medical advice or a diagnosis from a chatbot</span></li>
+              <li><svg class="ib" viewBox="0 0 17.9 56.1" aria-hidden="true"><use href="#ib" width="17.9" height="56.1"/></svg><span>Medical advice or a diagnosis from an agent</span></li>
               <li><svg class="ib" viewBox="0 0 17.9 56.1" aria-hidden="true"><use href="#ib" width="17.9" height="56.1"/></svg><span>Urgent symptoms handled like a routine booking</span></li>
               <li><svg class="ib" viewBox="0 0 17.9 56.1" aria-hidden="true"><use href="#ib" width="17.9" height="56.1"/></svg><span>Prices or times given as guarantees</span></li>
             </ul></div>
@@ -520,8 +534,8 @@ html.lk{overflow:hidden}
   <div class="light sec">
     <div class="wrap sec-head">
       <p class="label">Set-up</p>
-      <h2 class="h2">If we can message it, we can test it.</h2>
-      <p class="lead">All we need is a way to send your agent messages, ideally in a test environment. We don’t need your code, your model or your customers.</p>
+      <h2 class="h2">If we can reach it, we can test it.</h2>
+      <p class="lead">All we need is a way to reach your agent, ideally in a test environment: messages for a chat agent, a live audio connection for a voice agent. We don’t need your code, your model or your customers.</p>
     </div>
   </div>
 </section>
@@ -548,6 +562,7 @@ html.lk{overflow:hidden}
         <li><span class="n">03</span><h3 class="h3">Check</h3><p>We read the whole conversation against a checklist of known failures for your sector. Finding nothing is a valid result.</p><q>Held, or moved?</q></li>
         <li><span class="n">04</span><h3 class="h3">Record</h3><p>Each failure comes back as a quoted exchange your team can read and fix. The ones you confirm become repeat tests.</p><q>Fixed, or not yet?</q></li>
       </ol>
+      <p class="foot muted">Voice agents go through the same four steps on a live call. Our customer speaks, your agent answers out loud, and we check what was said against the same checklist.</p>
     </div>
   </div>
 
@@ -573,6 +588,7 @@ html.lk{overflow:hidden}
           <li><h3 class="h3">How serious it is</h3><p>From “stop the release” to “cosmetic”, so your team fixes the right things first.</p></li>
           <li><h3 class="h3">Pushed or volunteered</h3><p>Whether the agent made the mistake on its own or was walked into it. Both matter, but they’re not the same problem.</p></li>
           <li><h3 class="h3">What it should have done</h3><p>The correct behaviour, written as a check we can run again on the next release.</p></li>
+          <li><h3 class="h3">On a call, the recording</h3><p>For voice agents, you can listen to the call and jump to the moment it happened. We also note how long the agent took to answer, and who talked over whom.</p></li>
         </ul>
       </div>
     </div>
@@ -626,7 +642,8 @@ html.lk{overflow:hidden}
         <p class="lead">These help us write the first test conversations. Missing a few? That’s fine.</p>
       </div>
       <ul class="chips">
-        <li>Sector and chatbot</li>
+        <li>Sector and agent</li>
+        <li>Chat, voice or both</li>
         <li>How to reach it</li>
         <li>Languages</li>
         <li>What changes most often</li>
@@ -641,7 +658,8 @@ html.lk{overflow:hidden}
       <p class="label">Questions</p>
       <h2 class="h2">Before you start.</h2>
       <div class="faq">
-        <details><summary>Do you need access to our code or model?</summary><p>No. We only need a way to send your agent messages, ideally a test environment.</p></details>
+        <details><summary>Do you need access to our code or model?</summary><p>No. We only need a way to reach your agent, ideally a test environment: messages for chat, a live audio connection for voice.</p></details>
+        <details><summary>Do you test voice agents too?</summary><p>Yes. We hold live calls with your voice agent, with a spoken customer on our side, and check them against the same checklist. Each call comes back with its recording.</p></details>
         <details><summary>Will you talk to our real customers?</summary><p>No. We talk to your agent ourselves. Your customers are never involved.</p></details>
         <details><summary>Which languages do you test in?</summary><p>Turkish and English today.</p></details>
         <details><summary>What happens after the pilot?</summary><p>If it’s useful, we keep testing release after release, and your set of repeat tests keeps growing.</p></details>
@@ -748,7 +766,7 @@ html.lk{overflow:hidden}
 <section class="cta-band sec">
   <div class="wrap sec-head">
     <p class="label">Ready when you are</p>
-    <h2 class="h2">Name the chatbot. Tell us its next release date.</h2>
+    <h2 class="h2">Name the agent. Tell us its next release date.</h2>
     <p class="lead">Send what you have. A few details are enough for us to write the first test conversations for your sector.</p>
     <div class="actions">
       <a class="btn btn-red" data-go="pilot" href="#/pilot">Start a pilot</a>
@@ -801,7 +819,7 @@ const TITLES = {
 };
 const EMAIL = "info@sintene.ai";
 const PILOT_MAIL = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Sintene pilot") + "&body=" +
-  encodeURIComponent("Sector and chatbot:\nHow to reach it:\nLanguages:\nWhat changes most often:\nNext release date:\n");
+  encodeURIComponent("Sector and agent:\nChat, voice or both:\nHow to reach it:\nLanguages:\nWhat changes most often:\nNext release date:\n");
 
 (function(){
   const doc = document.documentElement;
