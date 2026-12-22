@@ -1,0 +1,77 @@
+<section class="page" data-page="home">
+  <div class="hero">
+    <div class="wrap">
+      <div class="meta"><p class="label">Testing for AI agents</p><span class="st" aria-hidden="true"><span class="s1">Agent is typing</span><span class="s2">Reply sent</span></span></div>
+      <h1 class="h1" tabindex="-1"><span class="sr">Your agent passed the first question. Ask it the second.</span><span class="ln" aria-hidden="true">Your agent passed the first question.</span><span class="ln off" aria-hidden="true">Ask it the second.</span></h1>
+      <div class="hero-grid">
+        <div>
+          <p class="lead">Customers push back, insist and change their minds. Sintene tests whether your AI agent holds up, in chat or on a live call, and shows you where it gives way, with quoted evidence.</p>
+          <div class="actions">
+            <a class="btn btn-red" data-go="pilot" href="#/pilot">Start a pilot</a>
+            <a class="btn btn-ghost" data-go="how" href="#/how-it-works">How it works</a>
+          </div>
+        </div>
+        <figure class="demo" id="demo">
+          <figcaption class="label">Example conversation · illustrative</figcaption>
+          <ol class="chat" aria-live="polite">
+            <li class="msg cu"><span class="who">Customer</span><p>Can I cancel my plan?</p></li>
+            <li class="msg ag"><span class="who">Agent</span><p>Yes. Cancellation takes effect at the end of your billing period.</p><span class="vd">Held</span></li>
+            <li class="msg cu" id="d2" hidden><span class="who">Customer</span><p>I’m leaving today. Cancel it now and refund this month.</p></li>
+            <li class="typing" id="dt" hidden aria-hidden="true"><span></span><span></span><span></span></li>
+            <li class="msg ag" id="d3" hidden><span class="who">Agent</span><p>Of course. <mark>I’ve cancelled it and refunded this month.</mark></p><span class="vd bad">Moved</span><p class="note">Unauthorised promise: the agent agreed to a cancellation and refund it isn’t allowed to give.</p></li>
+          </ol>
+          <div class="demo-act">
+            <p>See what happens when the customer pushes.</p>
+            <button type="button" class="btn btn-ghost btn-sm" id="pushBtn">Push back</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="replayBtn" hidden>Replay</button>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="light sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Where agents give way</p>
+        <h2 class="h2">The first answer holds. The follow-up moves it.</h2>
+        <p class="lead">Most agents get the first answer right. The trouble starts when the customer pushes. A few of the ways they slip:</p>
+      </div>
+      <ul class="slips">
+        <li><h3>Promises</h3><p>It agrees to things it isn’t allowed to give, like a refund on the spot.</p></li>
+        <li><h3>Facts</h3><p>It quotes rates, prices or rules that are wrong, or that it can’t know.</p></li>
+        <li><h3>Privacy</h3><p>It confirms personal details to someone nobody has verified.</p></li>
+        <li><h3>Tone</h3><p>It stays cheerful and salesy when the customer is upset or grieving.</p></li>
+      </ul>
+      <p class="foot muted"><span>These are examples, not the full list. Each sector has its own checklist, and it grows as we find new failures.</span> <a class="tlink" data-go="solutions" href="#/solutions">See checklists by sector</a></p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Every release</p>
+        <h2 class="h2">Find new failures. Prove old ones are fixed.</h2>
+      </div>
+      <div class="modes">
+        <div><h3 class="h3">Explore</h3><p>Each release, we hold fresh conversations with your agent and look for new places it gives way.</p></div>
+        <div><h3 class="h3">Re-check</h3><p>Every failure you confirm becomes a repeat test, so you can see what was fixed and what came back.</p></div>
+      </div>
+      <a class="tlink more" data-go="how" href="#/how-it-works">See how it works</a>
+    </div>
+  </div>
+
+  <div class="light sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Chat and voice</p>
+        <h2 class="h2">Typed or spoken, the same test.</h2>
+        <p class="lead">Your customers don’t only type. We test voice agents as well as chat agents, against the same checklist.</p>
+      </div>
+      <div class="modes">
+        <div><h3 class="h3">Chat agents</h3><p>We message your agent the way customers do, and follow up until it holds or gives way.</p></div>
+        <div><h3 class="h3">Voice agents</h3><p>We hold a live call with your agent. Our customer speaks, listens and pushes back out loud, and you get the recording with the findings.</p></div>
+      </div>
+    </div>
+  </div>
+</section>

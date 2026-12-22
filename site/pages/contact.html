@@ -1,0 +1,47 @@
+<section class="page" data-page="contact">
+  <div class="phero">
+    <div class="wrap">
+      <p class="label">Contact</p>
+      <h1 class="h1" tabindex="-1">Let’s talk about your agent.</h1>
+      <p class="lead">Write to us directly, or use the form. It opens an email you can check before sending.</p>
+    </div>
+  </div>
+
+  <div class="light sec">
+    <div class="wrap contact">
+      <div>
+        <p class="label">Email</p>
+        <div class="bigmail"><a data-mail="plain" href="mailto:info@sintene.ai">info@sintene.ai</a><button type="button" class="btn btn-ghost btn-sm" data-copy>Copy</button></div>
+        <div class="side-note">
+          <p><strong>Starting a pilot?</strong></p>
+          <p class="muted">The pilot email already lists what we’ll ask for.</p>
+          <p style="margin-top:14px"><a class="tlink" data-mail="pilot" href="mailto:info@sintene.ai">Open the pilot email</a></p>
+        </div>
+      </div>
+      <form class="form" id="contactForm" novalidate>
+        <div class="row2">
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
+        </div>
+        <div class="field"><label for="f-sector">Sector</label>
+          <select id="f-sector" name="sector">
+            <option value="">Choose one</option>
+            <option>Banking</option>
+            <option>Insurance</option>
+            <option>Telecom</option>
+            <option>Healthcare</option>
+            <option>E-commerce</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required placeholder="Tell us about your agent and what you’d like to test."></textarea></div>
+        <div class="form-foot">
+          <button type="submit" class="btn">Open in email</button>
+          <p>Nothing is sent from this page. Your email app opens with the message ready.</p>
+        </div>
+        <p class="form-done" id="formDone" role="status" hidden>Your email app should open now. If it doesn’t, write to info@sintene.ai.</p>
+        <p class="form-done" id="formErr" role="alert" hidden>Please add your name and a short message.</p>
+      </form>
+    </div>
+  </div>
+</section>
